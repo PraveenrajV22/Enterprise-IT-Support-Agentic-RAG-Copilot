@@ -13,10 +13,8 @@ langchain-pinecone
 langchain-community
 langchain-text-splitters
 langchain-tavily
-langchain-openai
 
 pinecone==11.1.0
-openai
 sentence-transformers==6.3.0
 beautifulsoup4==4.15.0
 pypdf
