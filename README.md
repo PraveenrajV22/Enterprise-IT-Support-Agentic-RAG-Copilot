@@ -117,7 +117,7 @@ Agentic RAG makes runtime decisions based on state: `Question → Route → Retr
 ## 7. Quick Start
 
 ### Step 1 — Clone the repository
-`git clone https://github.com/<your-username>/Enterprise-IT-Support-Agentic-RAG-Copilot.git`
+`git clone https://github.com/<praveenraj22>/Enterprise-IT-Support-Agentic-RAG-Copilot.git`
 `cd Enterprise-IT-Support-Agentic-RAG-Copilot`
 
 ### Step 2 — Create and activate a virtual environment
