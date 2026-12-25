@@ -48,13 +48,9 @@ def get_embedding_dimension(model_name: str | None = None) -> int:
 def get_embeddings():
     global _embeddings
     if _embeddings is None:
-        if not settings.groq_api_key:
-            raise RuntimeError("GROQ_API_KEY is missing")
-        _embeddings = HuggingFaceEmbeddings(
-            model_name="sentence-transformers/all-MiniLM-L6-v2",
-        )
+        model_name = settings.embedding_model or "sentence-transformers/all-MiniLM-L6-v2"
+        _embeddings = HuggingFaceEmbeddings(model_name=model_name)
     return _embeddings
-
 
 
 
